@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>متجر إلكتروني بسيط</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">� نون</div>
+      <nav class="nav-links">
+        <a href="#products">الأكثر مبيعاً</a>
+        <a href="#products">الإلكترونيات</a>
+        <a href="#products">الأزياء</a>
+        <a href="#cart" class="cart-link">
+          <span>السلة</span>
+          <strong id="cart-badge">0</strong>
+        </a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="auth-card">
+        <div class="auth-header">
+          <h2>مرحباً بك في متجر elzoze </h2>
+          <p>سجل دخولك أو أنشئ حساباً جديداً للاستمتاع بعروض يومية وسريعة التوصيل.</p>
+        </div>
+        <div class="auth-toggle">
+          <button class="auth-tab active" data-mode="login">تسجيل الدخول</button>
+          <button class="auth-tab" data-mode="signup">إنشاء حساب</button>
+        </div>
+        <form id="auth-form" class="auth-form">
+          <input id="auth-name" type="text" placeholder="الاسم الكامل" class="auth-input" />
+          <input id="auth-email" type="email" placeholder="البريد الإلكتروني" class="auth-input" required />
+          <input id="auth-password" type="password" placeholder="كلمة المرور" class="auth-input" required />
+          <button type="submit" class="btn btn-full auth-submit">تسجيل الدخول</button>
+        </form>
+        <p id="auth-message" class="auth-message"></p>
+      </section>
+
+      <section class="hero">
+        <div class="hero-text">
+          <span class="badge">توصيل سريع • ضمان جودة</span>
+          <h1>أفضل العروض والمنتجات من متجر واحد</h1>
+          <p>اكتشف أحدث الأجهزة، الأزياء، والإكسسوارات مع أسعار تنافسية وتوصيل سريع.</p>
+          <div class="hero-actions">
+            <a href="#products" class="btn">ابدأ التسوق</a>
+            <a href="#cart" class="btn btn-secondary">عرض السلة</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-top">
+            <span class="hero-card-tag">عروض اليوم</span>
+            <span class="hero-card-icon">⚡</span>
+          </div>
+          <div class="storefront">
+            <div class="storefront-window"></div>
+            <div class="storefront-door"></div>
+          </div>
+          <h3>تجربة تسوق احترافية</h3>
+          <p>تصميم عصري، عروض يومية، وخيارات شحن سريعة.</p>
+        </div>
+      </section>
+
+      <section class="stats">
+        <div class="stat-box">
+          <strong>+1000</strong>
+          <span>عميل سعيد</span>
+        </div>
+        <div class="stat-box">
+          <strong>24/7</strong>
+          <span>دعم فني</span>
+        </div>
+        <div class="stat-box">
+          <strong>شحن مجاني</strong>
+          <span>فوق 500 ر.س</span>
+        </div>
+      </section>
+
+      <section class="promo-slider">
+        <div class="promo-slide active">
+          <div>
+            <span class="promo-badge">أفضل عروض الأسبوع</span>
+            <h3>خصم يصل إلى 40% على أحدث الهواتف</h3>
+            <p>استمتع بالتوصيل السريع والضمان الرسمي.</p>
+          </div>
+          <div class="promo-visual">📱</div>
+        </div>
+      </section>
+
+      <section class="deal-section">
+        <div class="deal-card">
+          <h3>عروض اليوم</h3>
+          <p>أجهزة، سماعات، وأكسسوارات بأسعار خيالية.</p>
+        </div>
+        <div class="deal-card highlight">
+          <h3>شحن مجاني</h3>
+          <p>لأوامر أكثر من 500 ريال.</p>
+        </div>
+        <div class="deal-card">
+          <h3>ضمان رسمي</h3>
+          <p>كل المنتجين مزودين بضمان شامل.</p>
+        </div>
+      </section>
+
+      <section class="quick-categories">
+        <div class="category-pill">📱 الهواتف</div>
+        <div class="category-pill">💻 اللابتوبات</div>
+        <div class="category-pill">🎧 السمعيات</div>
+        <div class="category-pill">👗 الأزياء</div>
+        <div class="category-pill">🏠 البيت</div>
+      </section>
+
+      <section class="content-grid" id="products">
+        <div class="products-section">
+          <div class="section-title">
+            <h2>المنتجات المميزة</h2>
+            <span>أفضل الخيارات هذا الأسبوع</span>
+          </div>
+          <div id="product-list" class="product-list"></div>
+        </div>
+
+        <aside class="cart-section" id="cart">
+          <div class="section-title">
+            <h2>سلة المشتريات</h2>
+            <span>مراجعة طلبك</span>
+          </div>
+          <div id="cart-items" class="cart-items"></div>
+          <div class="cart-summary">
+            <div class="total-row">
+              <span>الإجمالي</span>
+              <strong id="cart-total">0 ر.س</strong>
+            </div>
+            <button id="checkout-btn" class="btn btn-full">إتمام الطلب</button>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
